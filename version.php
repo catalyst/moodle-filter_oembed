@@ -26,8 +26,8 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version   = 2026031301;
+$plugin->version   = 2026031302;
+$plugin->release   = 2026031302;
 $plugin->requires  = 2019111800;
 $plugin->component = 'filter_oembed';
 $plugin->maturity  = MATURITY_STABLE;
-$plugin->release   = '3.8.0 (Build - 2026031301)';
