@@ -17,7 +17,7 @@
 /**
  * Filter for component 'filter_oEmbed'
  *
- * @package   filter_oEmbed
+ * @package   filter_oembed
  * @copyright Erich M. Wappis / Guy Thomas 2016
  * @license   http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  * code based on the following filter
@@ -57,8 +57,8 @@ $string['providersrestrict'] = 'Restrict providers';
 $string['providersrestrict_desc'] = 'Restrict providers to a list of allowed providers';
 $string['providerurl'] = 'Provider URL';
 $string['rendermode'] = 'Render mode';
-$string['rendermode_help'] = 'Choose how oEmbed content is loaded. In client mode, the browser requests oEmbed content directly and sends credentials (such as cookies) with the request.';
 $string['rendermode_client'] = 'Client';
+$string['rendermode_help'] = 'Choose how oEmbed content is loaded. In client mode, the browser requests oEmbed content directly and sends credentials (such as cookies) with the request.';
 $string['rendermode_server'] = 'Server';
 $string['requiredfield'] = 'The field "{$a}" must be completed';
 $string['saveasnew'] = 'Save as new local';

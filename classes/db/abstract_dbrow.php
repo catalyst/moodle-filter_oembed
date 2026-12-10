@@ -24,6 +24,7 @@
  */
 
 namespace filter_oembed\db;
+
 use stdClass;
 
 /**

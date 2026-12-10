@@ -72,7 +72,8 @@ class text_filter extends \moodle_text_filter {
         $filtered = $text; // We need to return the original value if regex fails!
         if ($targettag == 'divtag') {
             $search = '/\<div\s[^\>]*data-oembed-href="(.*?)"(.*?)>(.*?)\<\/div\>/';
-        } else { // Using 'atag'.
+        } else {
+            // Using 'atag'.
             $search = '/\<a\s[^\>]*href="(.*?)"(?:.*?)>(?:.*?)\<\/a\>/is';
         }
 
