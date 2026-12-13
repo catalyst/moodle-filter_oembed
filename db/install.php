@@ -26,6 +26,7 @@
  */
 
 use filter_oembed\service\oembed;
+
 /**
  * Installs the OEmbed filter.
  */
